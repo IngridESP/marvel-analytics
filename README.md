@@ -21,10 +21,10 @@ Este proyecto me dio otra forma de mirar el universo Marvel y la próxima vez qu
 
 | Etapa | Trabajo realizado |
 |---|---|
-| Python y Jupyter | Exploración y limpieza inicial de los CSV de personajes y poderes. Filtré Marvel Comics, traté los marcadores de datos faltantes, uní los archivos por nombre y calculé un primer recuento de poderes. También preparé gráficos exploratorios, exportaciones CSV y un prototipo de buscador. |
-| Power BI Desktop | Afiné y pulí el análisis y el diseño durante la construcción del informe. Incorporé medidas y columnas, agrupé el número de poderes en tres niveles y en intervalos de cinco, y añadí comparativas por bando, género y personaje. |
+| Python y Jupyter | Exploración y limpieza inicial de los CSV de personajes y poderes: Filtrado Marvel Comics, tratamiento de los marcadores de datos faltantes, unión de los archivos por nombre y primer recuento de poderes. Preparación también de gráficos exploratorios, exportaciones CSV y un prototipo de buscador. |
+| Power BI Desktop | Optimización del análisis y del diseño durante la construcción del informe: Incorporación de medidas y columnas, agrupación del número de poderes en tres niveles y en intervalos de cinco, y comparativas por bando, género y personaje. |
 
-El notebook conserva los resultados exploratorios. Su salida guardada muestra 388 filas de Marvel, de las cuales 341 encontraron una coincidencia por nombre en la tabla de poderes. En esa etapa, la suma inicial igual a cero para las filas sin coincidencia, por lo que ese valor requiere distinguir entre ausencia de registro y ausencia de poderes. En el informe final la muestra es de 151 personajes en la vista general. Los hallazgos de esta página se refieren al informe de Power BI.
+El notebook conserva los resultados exploratorios. Su salida guardada muestra 388 filas de Marvel, de las cuales 341 encontraron una coincidencia por nombre en la tabla de poderes. En esa etapa, la suma inicial es igual a cero para las filas sin coincidencia, por lo que ese valor requiere distinguir entre ausencia de registro y ausencia de poderes. En el informe final la muestra es de 151 personajes en la vista general. Los hallazgos de esta página se refieren al informe de Power BI.
 
 ## 🎯 Selección de la muestra
 
@@ -67,7 +67,7 @@ Tablas auxiliares preparadas en Power BI: `base_heatmap`, `correlacion_poderes`,
 - En la vista general, 102 personajes (68%) están clasificados como héroes, 39 (26%) como villanos y 10 (7%) como neutrales.
 - La razas más comunes son humanos y mutantes, con un 51% del total de personajes.
 - El personaje Living Tribunal encabeza el ranking general con 35 poderes registrados. Captain Marvel es el segundo personaje más poderoso de todos, además de liderar el ranking femenino con 33 poderes.
-- El poder de Super fuerza es el mas frecuente y lo tienen 107 personajes, resistencia 98 y durabilidad 86 en segunda posición. La inteligencia destaca en el ranking femenino y ausente en el top 10 masculino.
+- El poder de Super fuerza es el mas frecuente y lo tienen 107 personajes, resistencia 98 y durabilidad 86 en segunda posición. La inteligencia destaca en el ranking femenino y está ausente en el top 10 masculino.
 - Los poderes relacionados con fuerza, resistencia y velocidad tienen una mayor relación positiva, tienden a combinarse más.
 - El intervalo más frecuente de poderes es de 6 a 10 poderes, con 50 de 151 personajes,(33% del total). En segundo lugar el intervalo de 11 a 15 con 38 personajes, (25% de la muestra).
 - Solo un 10% de heroes y un 10% de villanos, se encuentran en el nivel más alto de poder (21 a 35 poderes). Del grupo neutral el 40 % está en el nivel Alto.
